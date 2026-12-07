@@ -3,8 +3,8 @@
   <desc id="description">A hand-drawn technical illustration of a city bicycle with vinyl records for wheels and a large brass gramophone horn mounted over the rear wheel.</desc>
   <defs>
     <pattern id="paper-grain" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="4" r="0.8" fill="#806f59" opacity=".18"/>
-      <circle cx="13" cy="12" r="0.7" fill="#806f59" opacity=".12"/>
+      <circle cx="3" cy="4" r="0.8" fill="#747a77" opacity=".18"/>
+      <circle cx="13" cy="12" r="0.7" fill="#747a77" opacity=".12"/>
     </pattern>
     <g id="record-wheel" fill="none" stroke-linecap="round">
       <circle r="92" fill="#343a38" stroke="#343a38" stroke-width="7"/>
@@ -35,7 +35,7 @@
     </g>
   </defs>
 
-  <rect width="960" height="360" fill="#f3eddf"/>
+  <rect width="960" height="360" fill="#f0efeb"/>
   <rect width="960" height="360" fill="url(#paper-grain)"/>
   <path d="M19 21q195-7 381 0t540-1v318q-203 5-414 0t-505 1z" fill="none" stroke="#6b665b" stroke-width="2"/>
   <path d="M23 25q197-6 378 1m160 310q228 5 375-1" fill="none" stroke="#a3977e" stroke-width="1"/>

@@ -3,8 +3,8 @@
   <desc id="description">An illustrated technical study of over-ear headphones with telescoping accordion arms, flared brass listening horns, and a compact folded storage form.</desc>
   <defs>
     <pattern id="paper-grain" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="4" r="0.8" fill="#806f59" opacity=".18"/>
-      <circle cx="13" cy="12" r="0.7" fill="#806f59" opacity=".12"/>
+      <circle cx="3" cy="4" r="0.8" fill="#747a77" opacity=".18"/>
+      <circle cx="13" cy="12" r="0.7" fill="#747a77" opacity=".12"/>
     </pattern>
     <linearGradient id="brass" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0" stop-color="#ead09a"/>
@@ -17,10 +17,10 @@
     </linearGradient>
   </defs>
 
-  <rect width="960" height="500" fill="#f3eddf"/>
+  <rect width="960" height="500" fill="#f0efeb"/>
   <rect width="960" height="500" fill="url(#paper-grain)"/>
-  <path d="M19 21q195-7 381 0t540-1v458q-203 5-414 0t-505 1z" fill="none" stroke="#6b665b" stroke-width="2"/>
-  <path d="M23 25q197-6 378 1m160 450q228 5 375-1" fill="none" stroke="#a3977e" stroke-width="1"/>
+  <path d="M19 21q195-7 381 0t540-1v458q-203 5-414 0t-505 1z" fill="none" stroke="#747c7a" stroke-width="2"/>
+  <path d="M23 25q197-6 378 1m160 450q228 5 375-1" fill="none" stroke="#aaa9a1" stroke-width="1"/>
   <g fill="#4a4941" font-family="Georgia,serif" font-style="italic">
     <text x="54" y="52" font-size="16">Audioburgo · acoustic focus</text>
     <text x="706" y="52" font-size="12">telescoping mechanism detail</text>
