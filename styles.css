@@ -1329,6 +1329,10 @@ button {
   display: block;
 }
 
+.event-guest-name + .event-guest-name {
+  margin-top: 7px;
+}
+
 .event-guest strong {
   color: #455f6b;
   font-weight: 600;
