@@ -3,4 +3,8 @@ Based on DIE (Diversity Equity Inclusion) , these micronation principles are bas
 
 # The Micronation of senses contains 5 main states: 
 
-hearing state called audioburgo
+1. [Hearing State — Audioburgo](Hearing%20state%20micro%20nation.md)
+2. [Vision State](Vision%20state%20micro%20nation.md)
+3. [Taste State](Taste%20state%20micro%20nation.md)
+4. [Olfaction State](Olfaction%20state%20micro%20nation.md)
+5. [Touch State](Touch%20state%20micro%20nation.md)
