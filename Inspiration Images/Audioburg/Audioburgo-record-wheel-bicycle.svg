@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title description">
+  <title id="title">Audioburgo's record-wheel bicycle</title>
+  <desc id="description">A hand-drawn technical illustration of a city bicycle with vinyl records for wheels and a large brass gramophone horn mounted over the rear wheel.</desc>
+  <defs>
+    <pattern id="paper-grain" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="0.8" fill="#806f59" opacity=".18"/>
+      <circle cx="13" cy="12" r="0.7" fill="#806f59" opacity=".12"/>
+    </pattern>
+    <g id="record-wheel" fill="none" stroke-linecap="round">
+      <circle r="92" fill="#343a38" stroke="#343a38" stroke-width="7"/>
+      <circle r="84" stroke="#c1b59c" stroke-width="2"/>
+      <circle r="78" stroke="#777b71" stroke-width="2"/>
+      <g stroke="#c0b9a8" stroke-width="1.2">
+        <path id="wheel-spoke" d="M0-79v16"/>
+        <use href="#wheel-spoke" transform="rotate(30)"/>
+        <use href="#wheel-spoke" transform="rotate(60)"/>
+        <use href="#wheel-spoke" transform="rotate(90)"/>
+        <use href="#wheel-spoke" transform="rotate(120)"/>
+        <use href="#wheel-spoke" transform="rotate(150)"/>
+        <use href="#wheel-spoke" transform="rotate(180)"/>
+        <use href="#wheel-spoke" transform="rotate(210)"/>
+        <use href="#wheel-spoke" transform="rotate(240)"/>
+        <use href="#wheel-spoke" transform="rotate(270)"/>
+        <use href="#wheel-spoke" transform="rotate(300)"/>
+        <use href="#wheel-spoke" transform="rotate(330)"/>
+      </g>
+      <circle r="63" fill="#252b2b" stroke="#ad9c76" stroke-width="2"/>
+      <circle r="57" stroke="#65706d" stroke-width="1.5"/>
+      <circle r="49" stroke="#65706d" stroke-width="1"/>
+      <circle r="41" stroke="#65706d" stroke-width="1"/>
+      <circle r="32" stroke="#65706d" stroke-width="1"/>
+      <circle r="15" fill="#bd8c55" stroke="#302e27" stroke-width="2"/>
+      <circle r="5" fill="#302e27" stroke="#e0c995" stroke-width="1.5"/>
+      <path d="M-59-11a60 60 0 0 1 43-43M10 58a60 60 0 0 0 32-19" stroke="#88918a" stroke-width="1"/>
+    </g>
+  </defs>
+
+  <rect width="960" height="360" fill="#f3eddf"/>
+  <rect width="960" height="360" fill="url(#paper-grain)"/>
+  <path d="M19 21q195-7 381 0t540-1v318q-203 5-414 0t-505 1z" fill="none" stroke="#6b665b" stroke-width="2"/>
+  <path d="M23 25q197-6 378 1m160 310q228 5 375-1" fill="none" stroke="#a3977e" stroke-width="1"/>
+  <g fill="#4a4941" font-family="monospace">
+    <text x="44" y="47" font-size="9" letter-spacing="2">AUDIBURGO / ACOUSTIC BICYCLE STUDY</text>
+    <text x="805" y="47" font-size="8" letter-spacing="1.4">RECORD · HORN · WAYFINDING</text>
+  </g>
+  <g fill="none" stroke="#77756a" stroke-linecap="round">
+    <path d="M426 70h156" stroke-width="1" stroke-dasharray="2 8"/>
+    <path d="M576 65l9 5-9 5" stroke-width="1.3"/>
+    <path d="M126 322v14m-5-7h250m-8-5 8 5-8 5" stroke-width="1"/>
+    <path d="M506 322v14m-6-7h249m-8-5 8 5-8 5" stroke-width="1"/>
+    <path d="M76 88q38 26 39 61m-25-69q46 30 48 69m-34-77q52 33 55 74" stroke-width="1.4" opacity=".75"/>
+    <path d="M81 167h45m-45 5h24m-16-11h38" stroke-width="1"/>
+    <path d="M791 100v34m-8-26 8-8 8 8m-8 26-8-8m8 8 8-8" stroke-width="1"/>
+  </g>
+
+  <use href="#record-wheel" transform="translate(270 247)"/>
+  <use href="#record-wheel" transform="translate(690 247)"/>
+
+  <g fill="none" stroke="#424b44" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M270 247 425 138l49 109-204 0m155-109 109 22-60 87m60-87 96-3 15 14 45 76" stroke-width="7"/>
+    <path d="M267 247 422 142m-147 111 195-3m-38-111 109 22m-48 83 105-85m-8 0 87 81" stroke-width="1.6" opacity=".65"/>
+    <path d="M425 138 414 112m-28 3q31-10 69-2l5 8q-30 9-67 4z" fill="#8a6549" stroke-width="3"/>
+    <path d="M579 160 575 127m-5 2q20-6 40 0m-12-1 15-10m-37 11-11-8m-1 0 8-3" stroke-width="5"/>
+    <path d="M573 162v-8m9 12-4-10" stroke-width="2"/>
+    <path d="M446 247h58m-29-1 9 23m-25 0h33m-16-22 4-10" stroke-width="4"/>
+    <circle cx="475" cy="247" r="17" stroke-width="3"/>
+    <path d="M475 247 459 267m16-20 22 8" stroke-width="3"/>
+    <path d="M421 141 392 171m31-29 12-9m-29 43-8 6" stroke-width="3"/>
+    <path d="M267 247 246 167m24 80 19-80m402 80-30-83m30 83 29-78" stroke-width="1.5" opacity=".55"/>
+    <path d="M242 154h164m-157 0v11m145-11v11m-120-11v8m91-8v8" stroke="#706c5d" stroke-width="3"/>
+    <path d="M249 165v-9m150 9v-9" stroke="#a67c54" stroke-width="2"/>
+  </g>
+
+  <g stroke="#383b37" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M356 156h45l8 24-47 10-18-15z" fill="#303735" stroke-width="3"/>
+    <path d="M382 157c-43-18-92-44-133-63l-42-20q-17-8-28 8l-20 30q-9 14 7 23c58 17 130 23 213 59z" fill="#c39a5a" stroke-width="3"/>
+    <ellipse cx="176" cy="100" rx="14" ry="35" transform="rotate(28 176 100)" fill="#5a4932" stroke="#a87d45" stroke-width="4"/>
+    <ellipse cx="176" cy="100" rx="8" ry="26" transform="rotate(28 176 100)" fill="#302f29" stroke="#ddbf82" stroke-width="2"/>
+    <path d="M188 83q61 30 151 72m-157-56q54 27 144 69m-141-47q53 22 111 40" fill="none" stroke="#e0c287" stroke-width="2"/>
+    <path d="M356 156q14-7 23 1m-28 7q13-7 24 1" fill="none" stroke="#ead19a" stroke-width="2"/>
+    <path d="M369 182h46m-39 0v9m27-9v9" fill="none" stroke="#373d3a" stroke-width="3"/>
+  </g>
+
+  <g fill="none" stroke="#5c5b52" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M421 103q-1-18 17-28l8-5m-2 2 7-5-8-1" stroke-width="1.3"/>
+    <path d="M188 202q-29 1-42 14l-11 13m0-7-1 8 8-4" stroke-width="1.3"/>
+    <path d="M693 143q40-43 92-47m-8-3 8 3-7 5" stroke-width="1.3"/>
+    <path d="M468 302h72m-8-4 8 4-8 4" stroke-width="1"/>
+    <path d="M82 287h91m-7-4 7 4-7 4" stroke-width="1"/>
+  </g>
+  <g fill="#4a4941" font-family="monospace" font-size="8" letter-spacing="1">
+    <text x="54" y="278">RECORD-WHEEL</text>
+    <text x="731" y="83">REAR HORN</text>
+    <text x="514" y="300">PEDAL DRIVE</text>
+  </g>
+  <g fill="#3c3b35" opacity=".75">
+    <circle cx="48" cy="72" r="2"/><circle cx="60" cy="62" r="1.5"/><circle cx="894" cy="287" r="2"/>
+    <circle cx="912" cy="276" r="1.5"/><circle cx="914" cy="67" r="2"/><circle cx="903" cy="78" r="1.2"/>
+  </g>
+</svg>

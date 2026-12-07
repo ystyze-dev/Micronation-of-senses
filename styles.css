@@ -574,7 +574,7 @@ button {
 
 .kit-dialog .map-card,
 .kit-dialog .object-card,
-.kit-dialog .transit-card {
+.kit-dialog .bicycle-card {
   border-color: color-mix(in srgb, var(--state-accent) 24%, transparent);
 }
 
@@ -585,6 +585,33 @@ button {
 .kit-dialog .object-symbol {
   color: var(--state-accent);
   border-color: color-mix(in srgb, var(--state-accent) 34%, transparent);
+}
+
+.kit-dialog[data-state="hearing"] .object-card {
+  grid-template-columns: 1fr;
+  gap: 8px;
+  align-items: stretch;
+  padding: 14px;
+}
+
+.kit-dialog[data-state="hearing"] .object-art {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  background: #f0eadc;
+  border: 1px solid rgba(64, 77, 61, 0.13);
+  border-radius: 6px;
+}
+
+.kit-dialog[data-state="hearing"] .object-art img {
+  width: 100%;
+  height: auto;
+  max-height: 200px;
+  object-fit: contain;
+}
+
+.kit-dialog[data-state="hearing"] .object-copy {
+  padding: 0 2px 2px;
 }
 
 .kit-dialog .manifesto {
@@ -789,7 +816,7 @@ button {
   font-weight: 500;
 }
 
-.transit-card {
+.bicycle-card {
   margin: 0;
   overflow: hidden;
   background: #e8e7dc;
@@ -797,31 +824,30 @@ button {
   border-radius: 9px;
 }
 
-.transit-card img {
+.bicycle-card img {
   display: block;
   width: 100%;
   height: auto;
 }
 
-.transit-card figcaption {
+.bicycle-card figcaption {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
+  gap: 6px;
   padding: 10px 11px 12px;
 }
 
-.transit-card figcaption span {
+.bicycle-card figcaption span {
   color: #70766c;
-  font-size: 8px;
+  font-size: 9px;
   line-height: 1.45;
 }
 
-.transit-card figcaption strong {
+.bicycle-card figcaption strong {
   display: block;
-  margin-bottom: 4px;
+  margin-bottom: 0;
   color: #526553;
   font-family: var(--mono);
-  font-size: 6px;
+  font-size: 7px;
   font-weight: 500;
   letter-spacing: 0.04em;
 }
@@ -1264,21 +1290,13 @@ button {
     font-size: 11px;
   }
 
-  .transit-card {
+  .bicycle-card {
     grid-column: 1 / -1;
   }
 
-  .transit-card figcaption {
-    gap: 6px;
-    padding: 8px 9px 10px;
-  }
-
-  .transit-card figcaption span {
-    font-size: 7px;
-  }
-
-  .transit-card figcaption strong {
-    font-size: 5px;
+  .bicycle-card figcaption {
+    gap: 5px;
+    padding: 9px;
   }
 
   .map-stamp {
@@ -1300,6 +1318,21 @@ button {
   .object-art img {
     width: 68px;
     height: 58px;
+  }
+
+  .kit-dialog[data-state="hearing"] .object-card {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .kit-dialog[data-state="hearing"] .object-art,
+  .kit-dialog[data-state="hearing"] .object-art img {
+    width: 100%;
+    height: auto;
+  }
+
+  .kit-dialog[data-state="hearing"] .object-art img {
+    max-height: 175px;
   }
 
   .object-symbol {

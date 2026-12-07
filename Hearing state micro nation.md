@@ -9,7 +9,7 @@ Musicians, piano tuners, sound engineers, instrument technicians, and acoustical
 Over-developed hearing citizens act as effective listening partners, environmental managers, and sensory bridges. They create:
 
 - Personal digital microphones with signal-to-no noise enhancement.
-- Folding-horn headphones that bring nearby speech and public announcements into clearer focus for foreign visitors and citizens with under-developed hearing.
+- Folding-horn headphones with telescoping accordion arms that bring nearby speech and public announcements into clearer focus for foreign visitors and citizens with under-developed hearing.
 - Direct television and audio streamers for media access.
 - Tactile and haptic alerting systems.
 - Induction loops and telecoil-compatible public infrastructure.
@@ -57,9 +57,7 @@ Audioburgo uses acoustic zoning: instrument workshops and testing rooms sit behi
 
 ### Nature and public infrastructure
 
-Wind-vane trumpets collect distant birdsong and wind patterns. Tidal organ steps turn the harbor rhythm into sound and vibration. Subterranean ground-horns reveal ant activity, earthworms, and roots without disturbing the soil. Record-disc bicycle wheels provide gentle auditory wayfinding, while a rear-facing gramophone-style speaker horn carries soft directional signals. Expandable ear-cones help citizens listen across lakes or rivers.
-
-Quiet transit connects each district. Magnetically levitating metro cars float above their guideways to avoid wheel-on-track rumble. Bicycles use record discs as wheels and carry a rear-facing gramophone-style speaker horn above the rear wheel to share soft, directional signals. Stations incorporate perforated acoustic baffles and sound-absorbing canopies to soften noise from nearby cars without masking important public alerts.
+Wind-vane trumpets collect distant birdsong and wind patterns. Tidal organ steps turn the harbor rhythm into sound and vibration. Subterranean ground-horns reveal ant activity, earthworms, and roots without disturbing the soil. Record-disc bicycle wheels provide gentle auditory wayfinding, while a rear-facing gramophone horn carries soft directional signals. Expandable ear-cones help citizens listen across lakes or rivers.
 
 ### Customs
 
