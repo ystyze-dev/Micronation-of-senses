@@ -57,9 +57,9 @@ Audioburgo uses acoustic zoning: instrument workshops and testing rooms sit behi
 
 ### Nature and public infrastructure
 
-Wind-vane trumpets collect distant birdsong and wind patterns. Tidal organ steps turn the harbor rhythm into sound and vibration. Subterranean ground-horns reveal ant activity, earthworms, and roots without disturbing the soil. Record-disc bicycle wheels provide gentle auditory wayfinding, while rear-mounted gramophone horns carry soft directional signals. Expandable ear-cones help citizens listen across lakes or rivers.
+Wind-vane trumpets collect distant birdsong and wind patterns. Tidal organ steps turn the harbor rhythm into sound and vibration. Subterranean ground-horns reveal ant activity, earthworms, and roots without disturbing the soil. Record-disc bicycle wheels provide gentle auditory wayfinding, while a rear-facing gramophone-style speaker horn carries soft directional signals. Expandable ear-cones help citizens listen across lakes or rivers.
 
-Quiet transit connects each district. Magnetically levitating metro cars float above their guideways to avoid wheel-on-track rumble. Bicycles use record discs as wheels and carry gramophone horns on their rear racks to share soft, directional signals. Stations incorporate perforated acoustic baffles and sound-absorbing canopies to soften noise from nearby cars without masking important public alerts.
+Quiet transit connects each district. Magnetically levitating metro cars float above their guideways to avoid wheel-on-track rumble. Bicycles use record discs as wheels and carry a rear-facing gramophone-style speaker horn above the rear wheel to share soft, directional signals. Stations incorporate perforated acoustic baffles and sound-absorbing canopies to soften noise from nearby cars without masking important public alerts.
 
 ### Customs
 

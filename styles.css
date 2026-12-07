@@ -510,13 +510,17 @@ button {
   --state-soft: #e8e8dc;
   width: min(100% - 32px, 1080px);
   max-width: 1080px;
-  max-height: min(92svh, 920px);
+  height: min(78svh, 820px);
+  max-height: 78svh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   padding: 0;
   color: var(--ink);
   background: var(--paper);
   border: 1px solid rgba(65, 76, 61, 0.35);
   border-radius: 18px;
   box-shadow: 0 28px 100px rgba(26, 34, 27, 0.3);
+  scrollbar-gutter: stable;
 }
 
 .kit-dialog[open] {
@@ -612,11 +616,15 @@ button {
 }
 
 .kit-header {
+  position: sticky;
+  z-index: 2;
+  top: 0;
   display: flex;
   min-height: 70px;
   align-items: center;
   justify-content: space-between;
   padding: 12px 28px;
+  background: var(--paper);
   border-bottom: 1px solid var(--line);
 }
 
@@ -631,6 +639,17 @@ button {
   display: flex;
   align-items: center;
   gap: 18px;
+}
+
+.kit-scroll-cue {
+  color: #85877d;
+  font-family: var(--mono);
+  font-size: 7px;
+  letter-spacing: 0.06em;
+}
+
+.kit-scroll-cue span {
+  color: var(--rust);
 }
 
 .kit-edition {
@@ -805,6 +824,25 @@ button {
   font-size: 6px;
   font-weight: 500;
   letter-spacing: 0.04em;
+}
+
+.bike-designers,
+.bike-reference {
+  display: block;
+  margin-top: 6px;
+  font-size: 7px;
+  line-height: 1.45;
+}
+
+.bike-designers {
+  color: #59685a;
+}
+
+.bike-reference {
+  width: fit-content;
+  color: #8c6449;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .object-card {
@@ -1145,13 +1183,18 @@ button {
 
   .kit-dialog {
     width: min(100% - 18px, 560px);
-    max-height: 94svh;
+    height: min(80svh, 680px);
+    max-height: 80svh;
     border-radius: 13px;
   }
 
   .kit-header {
     min-height: 62px;
-    padding: 10px 14px;
+    padding: 10px 12px;
+  }
+
+  .kit-scroll-cue {
+    font-size: 6px;
   }
 
   .kit-header-actions {
@@ -1352,6 +1395,10 @@ button {
   .kit-header {
     padding-right: 10px;
     padding-left: 10px;
+  }
+
+  .kit-scroll-cue {
+    display: none;
   }
 
   .kit-edition {
