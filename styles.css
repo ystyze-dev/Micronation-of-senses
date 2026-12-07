@@ -1242,6 +1242,113 @@ button {
   line-height: 1.65;
 }
 
+.career-window {
+  margin-top: 16px;
+  padding: 16px;
+  background: rgba(226, 228, 224, 0.52);
+  border: 1px solid color-mix(in srgb, var(--state-accent) 24%, transparent);
+  border-radius: 9px;
+}
+
+.career-window-heading .card-overline,
+.internship-card > .card-overline {
+  color: var(--state-accent);
+  font-family: var(--mono);
+  font-size: 7px;
+  letter-spacing: 0.07em;
+}
+
+.career-window-heading h3 {
+  margin: 7px 0 5px;
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+
+.career-window-heading p,
+.career-card p,
+.internship-card p {
+  margin: 0;
+  color: #6e7e87;
+  font-size: 9px;
+  line-height: 1.55;
+}
+
+.career-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.career-card {
+  padding: 11px 12px;
+  background: rgba(255, 255, 255, 0.48);
+  border: 1px solid rgba(59, 89, 105, 0.12);
+  border-radius: 6px;
+}
+
+.career-card h4,
+.internship-card h4 {
+  margin: 0;
+  color: #435d69;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.career-focus,
+.internship-partners {
+  display: block;
+  margin: 3px 0 7px;
+  color: #7a898f;
+  font-family: var(--mono);
+  font-size: 7px;
+  line-height: 1.45;
+}
+
+.career-card ul,
+.internship-rotations {
+  display: grid;
+  gap: 4px;
+  margin: 7px 0 0;
+  padding-left: 15px;
+  color: #657780;
+  font-size: 8px;
+  line-height: 1.45;
+}
+
+.career-card li::marker,
+.internship-rotations li::marker {
+  color: var(--state-accent);
+}
+
+.internship-card {
+  margin-top: 12px;
+  padding: 12px;
+  background: color-mix(in srgb, var(--state-soft) 72%, white);
+  border-left: 2px solid var(--state-accent);
+}
+
+.internship-card h4 {
+  margin-top: 6px;
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.internship-card .internship-partners {
+  margin: 5px 0 7px;
+}
+
+.internship-card .internship-outcome {
+  margin-top: 8px;
+  color: #526e78;
+  font-weight: 600;
+}
+
 .events-window {
   margin-top: 16px;
   padding: 16px;

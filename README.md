@@ -4,7 +4,7 @@ An interactive atlas for a micronation imagined around sensory difference, share
 
 ## Explore the website
 
-Open `index.html` in a browser. Select any of the five circular state flags to open its citizen kit, with a state flag, illustrated territory map, visitor object, and manifesto.
+Open `index.html` in a browser. Select any of the five circular state flags to open its citizen kit, with a state flag, illustrated territory map, visitor object, manifesto, state-specific career paths, and an internship exchange placement.
 
 The site is built with plain HTML, CSS, and JavaScript; it does not require a build step or package installation.
 
