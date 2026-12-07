@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" fill="none">
+  <title>Audioburgo postcard: Harbor Notes</title>
+  <desc>A warm illustrated coastal harbor with hillside homes, listening beacons, water, and a small sailboat.</desc>
+  <defs>
+    <linearGradient id="sky-01" x1="500" y1="76" x2="500" y2="438" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DCE5E1"/>
+      <stop offset="1" stop-color="#F0E7D7"/>
+    </linearGradient>
+    <linearGradient id="sea-01" x1="333" y1="350" x2="930" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#648F93"/>
+      <stop offset="1" stop-color="#9BB8B5"/>
+    </linearGradient>
+    <clipPath id="scene-01"><rect x="38" y="92" width="924" height="492" rx="14"/></clipPath>
+  </defs>
+  <rect width="1000" height="700" fill="#F2EFE6"/>
+  <rect x="16" y="16" width="968" height="668" rx="25" stroke="#61787A" stroke-width="3"/>
+  <text x="50" y="61" fill="#344348" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3">AUDIOBURGO</text>
+  <text x="50" y="80" fill="#708083" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">MICRONATION OF SENSES · POSTCARD 01</text>
+  <g transform="translate(857 29)">
+    <rect width="94" height="46" rx="5" fill="#E4E2D9" stroke="#8A9B97" stroke-width="2" stroke-dasharray="4 4"/>
+    <circle cx="23" cy="23" r="13" stroke="#66858A" stroke-width="2"/>
+    <path d="M17 25C21 19 25 19 29 25M17 30C21 24 25 24 29 30" stroke="#66858A" stroke-width="2" stroke-linecap="round"/>
+    <text x="45" y="21" fill="#526A70" font-family="Arial,sans-serif" font-size="7" letter-spacing="1">SOUND</text>
+    <text x="45" y="31" fill="#526A70" font-family="Arial,sans-serif" font-size="7" letter-spacing="1">POST</text>
+  </g>
+  <g clip-path="url(#scene-01)">
+    <rect x="38" y="92" width="924" height="492" fill="url(#sky-01)"/>
+    <circle cx="795" cy="176" r="48" fill="#E7C99E"/>
+    <path d="M38 321C170 283 267 278 376 292C487 307 590 284 699 289C818 293 893 273 962 246V584H38V321Z" fill="#7D9690"/>
+    <path d="M38 361C149 319 259 315 356 333C456 351 543 337 646 341C765 346 869 318 962 293V584H38V361Z" fill="#B2B7A7"/>
+    <path d="M38 396C174 363 272 359 365 377C456 394 560 381 668 386C797 392 887 358 962 337V584H38V396Z" fill="#D6C9AC"/>
+    <path d="M391 293C471 298 499 328 486 358C472 388 422 401 406 426C389 453 416 477 472 485C533 494 601 479 659 493C700 502 727 528 756 584H962V320C832 353 742 365 647 357C553 350 517 326 486 304C460 286 431 286 391 293Z" fill="url(#sea-01)"/>
+    <path d="M426 313C482 321 507 343 493 366C480 389 440 404 427 426C408 459 445 478 491 481" stroke="#EEE5D2" stroke-width="11" stroke-linecap="round"/>
+    <path d="M38 505C210 472 302 489 417 474M39 541C187 515 280 529 370 517M710 393C796 386 877 366 962 343M740 431C823 418 895 399 962 379M801 478C860 466 916 451 962 433" stroke="#C1D2CB" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+    <path d="M86 290L111 217L136 290V334H86V290Z" fill="#B97E68"/>
+    <path d="M78 219L111 187L144 219H78Z" fill="#53696B"/>
+    <rect x="94" y="251" width="12" height="17" fill="#E8D5B6"/>
+    <rect x="116" y="251" width="12" height="17" fill="#E8D5B6"/>
+    <path d="M157 280L183 205L211 280V327H157V280Z" fill="#D3A27E"/>
+    <path d="M149 208L183 174L219 208H149Z" fill="#788B80"/>
+    <rect x="166" y="240" width="12" height="18" fill="#EEE2CA"/>
+    <rect x="190" y="240" width="12" height="18" fill="#EEE2CA"/>
+    <path d="M226 295L251 226L276 295V330H226V295Z" fill="#E4D3B4"/>
+    <path d="M219 229L251 197L283 229H219Z" fill="#B5746F"/>
+    <rect x="239" y="259" width="12" height="16" fill="#708882"/>
+    <path d="M530 328V233M523 233H537M530 238L516 253H544L530 238Z" stroke="#516C72" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M625 362V270M618 270H632M625 275L611 290H639L625 275Z" stroke="#516C72" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M793 389V296M786 296H800M793 301L779 316H807L793 301Z" stroke="#516C72" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="530" cy="214" r="5" fill="#B5746F"/>
+    <circle cx="625" cy="251" r="5" fill="#B5746F"/>
+    <circle cx="793" cy="277" r="5" fill="#B5746F"/>
+    <path d="M834 407L884 407L863 381L844 382L834 407Z" fill="#F0E8D6"/>
+    <path d="M863 381V358L880 407" stroke="#506A70" stroke-width="3"/>
+    <path d="M830 411H890" stroke="#506A70" stroke-width="4" stroke-linecap="round"/>
+    <path d="M476 335C497 330 512 333 525 341M570 459C588 455 603 456 617 463M790 526C814 520 833 521 850 527" stroke="#E4E7DD" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  </g>
+  <path d="M48 608H952" stroke="#C8CBC2" stroke-width="2"/>
+  <text x="50" y="650" fill="#344348" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="2">HARBOR NOTES</text>
+  <text x="950" y="650" text-anchor="end" fill="#718183" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">A PLACE TO LISTEN</text>
+</svg>

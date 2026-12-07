@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" fill="none">
+  <title>Audioburgo postcard: Listening Grove</title>
+  <desc>A songbird rests among broad leaves beside a brass listening horn in a quiet garden.</desc>
+  <defs>
+    <linearGradient id="grove-03" x1="500" y1="92" x2="500" y2="584" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDE4D9"/>
+      <stop offset="1" stop-color="#A7B8A7"/>
+    </linearGradient>
+    <clipPath id="scene-03"><rect x="38" y="92" width="924" height="492" rx="14"/></clipPath>
+  </defs>
+  <rect width="1000" height="700" fill="#F2EFE6"/>
+  <rect x="16" y="16" width="968" height="668" rx="25" stroke="#61787A" stroke-width="3"/>
+  <text x="50" y="61" fill="#344348" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3">AUDIOBURGO</text>
+  <text x="50" y="80" fill="#708083" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">MICRONATION OF SENSES · POSTCARD 03</text>
+  <g transform="translate(857 29)">
+    <rect width="94" height="46" rx="5" fill="#E4E2D9" stroke="#8A9B97" stroke-width="2" stroke-dasharray="4 4"/>
+    <circle cx="23" cy="23" r="13" stroke="#66858A" stroke-width="2"/>
+    <path d="M17 25C21 19 25 19 29 25M17 30C21 24 25 24 29 30" stroke="#66858A" stroke-width="2" stroke-linecap="round"/>
+    <text x="45" y="21" fill="#526A70" font-family="Arial,sans-serif" font-size="7" letter-spacing="1">SOUND</text>
+    <text x="45" y="31" fill="#526A70" font-family="Arial,sans-serif" font-size="7" letter-spacing="1">POST</text>
+  </g>
+  <g clip-path="url(#scene-03)">
+    <rect x="38" y="92" width="924" height="492" fill="url(#grove-03)"/>
+    <circle cx="783" cy="183" r="48" fill="#E8C99D" opacity=".8"/>
+    <path d="M38 486C175 435 286 463 398 449C521 433 624 446 737 421C839 398 907 416 962 389V584H38V486Z" fill="#758F7E"/>
+    <path d="M38 536C179 505 286 520 422 505C563 489 660 507 789 483C866 469 921 477 962 460V584H38V536Z" fill="#9EAF99"/>
+    <path d="M80 584C176 485 234 361 300 240M246 584C317 464 378 359 440 222M911 584C847 468 817 365 790 238" stroke="#526E66" stroke-width="24" stroke-linecap="round"/>
+    <path d="M148 427C80 426 64 375 96 346C157 352 176 387 148 427ZM219 330C150 316 144 262 181 234C240 249 253 286 219 330ZM350 395C287 401 260 360 281 323C341 315 371 345 350 395ZM388 286C325 276 309 230 340 197C398 213 417 249 388 286ZM838 395C901 390 925 345 898 315C841 321 813 354 838 395ZM843 294C903 276 908 230 875 204C821 222 805 256 843 294Z" fill="#789789"/>
+    <path d="M153 426C101 402 95 372 103 357M221 328C175 297 178 264 188 249M349 393C302 375 292 347 290 333M389 284C354 257 350 227 350 212M840 392C885 366 895 339 891 326M843 291C885 260 883 230 872 216" stroke="#CCD5C8" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+    <path d="M263 383C376 373 474 368 611 374" stroke="#735A46" stroke-width="15" stroke-linecap="round"/>
+    <path d="M501 376C532 359 561 348 599 341" stroke="#735A46" stroke-width="10" stroke-linecap="round"/>
+    <path d="M679 397V311M671 311H687M679 318L663 333H695L679 318Z" stroke="#536D70" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M681 307L735 282L800 284L761 309L724 312" fill="#C88A72" stroke="#6E6960" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M800 284L854 282L810 310L761 309" fill="#D6B38B" stroke="#6E6960" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M723 312L742 319M744 309L762 318M766 307L783 315" stroke="#F0E6D6" stroke-width="3" stroke-linecap="round"/>
+    <path d="M681 322C666 330 656 344 653 361" stroke="#536D70" stroke-width="4" stroke-linecap="round" stroke-dasharray="4 9"/>
+    <path d="M493 365C508 333 542 317 577 327C606 336 617 363 598 382C581 399 540 397 516 383L493 365Z" fill="#C98167" stroke="#4F6262" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M503 362C470 348 466 328 481 317C507 320 520 338 516 356" fill="#C98167" stroke="#4F6262" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M577 328C603 306 629 309 640 328C627 351 610 360 591 361" fill="#6F8983" stroke="#4F6262" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="583" cy="339" r="6" fill="#253439"/>
+    <path d="M493 366L478 371L493 378" fill="#D8B08D" stroke="#4F6262" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M535 388L531 408M566 390L571 407M526 410H539M566 409H580" stroke="#4F6262" stroke-width="4" stroke-linecap="round"/>
+    <path d="M437 331C450 324 462 323 473 327M644 296C657 290 668 290 679 294" stroke="#6B8781" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="458" cy="304" r="4" fill="#B5746F"/>
+    <circle cx="470" cy="294" r="3" fill="#B5746F"/>
+    <circle cx="484" cy="301" r="4" fill="#B5746F"/>
+  </g>
+  <path d="M48 608H952" stroke="#C8CBC2" stroke-width="2"/>
+  <text x="50" y="650" fill="#344348" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="2">LISTENING GROVE</text>
+  <text x="950" y="650" text-anchor="end" fill="#718183" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">A QUIET REFUGE</text>
+</svg>

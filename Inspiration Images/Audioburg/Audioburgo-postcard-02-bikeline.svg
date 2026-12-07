@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" fill="none">
+  <title>Audioburgo postcard: The Quiet Bikeline</title>
+  <desc>Neighbors ride record-wheel bicycles along a coastal path through the softly colored city.</desc>
+  <defs>
+    <linearGradient id="sky-02" x1="500" y1="92" x2="500" y2="435" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9E5E1"/>
+      <stop offset="1" stop-color="#EFE4D1"/>
+    </linearGradient>
+    <clipPath id="scene-02"><rect x="38" y="92" width="924" height="492" rx="14"/></clipPath>
+  </defs>
+  <rect width="1000" height="700" fill="#F2EFE6"/>
+  <rect x="16" y="16" width="968" height="668" rx="25" stroke="#61787A" stroke-width="3"/>
+  <text x="50" y="61" fill="#344348" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3">AUDIOBURGO</text>
+  <text x="50" y="80" fill="#708083" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">MICRONATION OF SENSES · POSTCARD 02</text>
+  <g transform="translate(857 29)">
+    <rect width="94" height="46" rx="5" fill="#E4E2D9" stroke="#8A9B97" stroke-width="2" stroke-dasharray="4 4"/>
+    <circle cx="23" cy="23" r="13" stroke="#66858A" stroke-width="2"/>
+    <path d="M17 25C21 19 25 19 29 25M17 30C21 24 25 24 29 30" stroke="#66858A" stroke-width="2" stroke-linecap="round"/>
+    <text x="45" y="21" fill="#526A70" font-family="Arial,sans-serif" font-size="7" letter-spacing="1">SOUND</text>
+    <text x="45" y="31" fill="#526A70" font-family="Arial,sans-serif" font-size="7" letter-spacing="1">POST</text>
+  </g>
+  <g clip-path="url(#scene-02)">
+    <rect x="38" y="92" width="924" height="492" fill="url(#sky-02)"/>
+    <circle cx="811" cy="162" r="43" fill="#E9C9A0"/>
+    <path d="M38 321C171 282 265 294 369 314C483 336 590 315 703 291C809 269 888 276 962 256V584H38V321Z" fill="#80978E"/>
+    <path d="M38 364C157 334 273 344 374 360C490 379 595 357 698 335C809 311 896 318 962 300V584H38V364Z" fill="#AEB8A8"/>
+    <path d="M38 421C181 389 325 398 460 415C608 433 742 408 871 386L962 371V584H38V421Z" fill="#6F9A9C"/>
+    <path d="M38 483C193 467 344 477 490 487C650 499 812 480 962 457V584H38V483Z" fill="#E2D5BC"/>
+    <path d="M38 526C180 514 343 531 501 536C664 542 823 522 962 500V584H38V526Z" fill="#C5AE91"/>
+    <path d="M45 501C198 485 345 497 492 507C650 518 814 498 955 477" stroke="#667E80" stroke-width="8" stroke-linecap="round"/>
+    <path d="M58 508C201 493 346 505 493 515C649 526 808 507 945 486" stroke="#F3EBDD" stroke-width="3" stroke-linecap="round" stroke-dasharray="11 14"/>
+    <path d="M115 320V251L139 234L161 251V326M165 312V228L193 209L219 229V321M224 325V269L248 253L271 270V335" fill="#E9DABF" stroke="#566F72" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M115 251L139 234L161 251M165 228L193 209L219 229M224 269L248 253L271 270" stroke="#B5746F" stroke-width="6" stroke-linejoin="round"/>
+    <g stroke="#29373B" stroke-width="8">
+      <circle cx="286" cy="461" r="54" fill="#303A3C"/>
+      <circle cx="434" cy="461" r="54" fill="#303A3C"/>
+      <circle cx="651" cy="461" r="54" fill="#303A3C"/>
+      <circle cx="799" cy="461" r="54" fill="#303A3C"/>
+    </g>
+    <g stroke="#8EAAA6" stroke-width="3" opacity=".9">
+      <circle cx="286" cy="461" r="41"/>
+      <circle cx="286" cy="461" r="29"/>
+      <circle cx="286" cy="461" r="17"/>
+      <circle cx="434" cy="461" r="41"/>
+      <circle cx="434" cy="461" r="29"/>
+      <circle cx="434" cy="461" r="17"/>
+      <circle cx="651" cy="461" r="41"/>
+      <circle cx="651" cy="461" r="29"/>
+      <circle cx="651" cy="461" r="17"/>
+      <circle cx="799" cy="461" r="41"/>
+      <circle cx="799" cy="461" r="29"/>
+      <circle cx="799" cy="461" r="17"/>
+    </g>
+    <g stroke="#415D63" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M286 461L340 386L382 461L286 461L340 386L434 461L382 461L404 389H432"/>
+      <path d="M651 461L705 386L747 461L651 461L705 386L799 461L747 461L769 389H797"/>
+    </g>
+    <path d="M398 383L420 383L438 378L444 383" stroke="#B5746F" stroke-width="6" stroke-linecap="round"/>
+    <path d="M763 383L785 383L803 378L809 383" stroke="#B5746F" stroke-width="6" stroke-linecap="round"/>
+    <g stroke="#485B5E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M340 376L318 322L366 310L407 367"/>
+      <path d="M705 376L684 322L732 310L773 367"/>
+    </g>
+    <g fill="#B5746F">
+      <circle cx="315" cy="301" r="17"/>
+      <circle cx="681" cy="301" r="17"/>
+    </g>
+    <path d="M309 318L355 332L377 375M691 318L737 332L759 375" stroke="#D39A7E" stroke-width="22" stroke-linecap="round"/>
+    <path d="M337 333L317 369M715 333L694 369" stroke="#485B5E" stroke-width="9" stroke-linecap="round"/>
+    <path d="M258 402C272 397 283 398 294 404M623 402C637 397 648 398 659 404" stroke="#E9DABF" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="510" cy="355" r="8" fill="#D1977C"/>
+    <path d="M510 363V393M510 375L495 386M510 375L525 386M510 393L500 410M510 393L522 408" stroke="#516B70" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="511" cy="341" r="11" fill="#B5746F"/>
+  </g>
+  <path d="M48 608H952" stroke="#C8CBC2" stroke-width="2"/>
+  <text x="50" y="650" fill="#344348" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="2">THE QUIET BIKELINE</text>
+  <text x="950" y="650" text-anchor="end" fill="#718183" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">ROLL SOFTLY</text>
+</svg>

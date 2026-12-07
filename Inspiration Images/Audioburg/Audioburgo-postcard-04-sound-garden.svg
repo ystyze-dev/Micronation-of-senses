@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" fill="none">
+  <title>Audioburgo postcard: Sound-Machine Garden</title>
+  <desc>Abstract listening horns and resonators stand among grasses in a gentle coastal garden.</desc>
+  <defs>
+    <linearGradient id="garden-04" x1="500" y1="92" x2="500" y2="584" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDE5E1"/>
+      <stop offset="1" stop-color="#E9DCC4"/>
+    </linearGradient>
+    <clipPath id="scene-04"><rect x="38" y="92" width="924" height="492" rx="14"/></clipPath>
+  </defs>
+  <rect width="1000" height="700" fill="#F2EFE6"/>
+  <rect x="16" y="16" width="968" height="668" rx="25" stroke="#61787A" stroke-width="3"/>
+  <text x="50" y="61" fill="#344348" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3">AUDIOBURGO</text>
+  <text x="50" y="80" fill="#708083" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">MICRONATION OF SENSES · POSTCARD 04</text>
+  <g transform="translate(857 29)">
+    <rect width="94" height="46" rx="5" fill="#E4E2D9" stroke="#8A9B97" stroke-width="2" stroke-dasharray="4 4"/>
+    <circle cx="23" cy="23" r="13" stroke="#66858A" stroke-width="2"/>
+    <path d="M17 25C21 19 25 19 29 25M17 30C21 24 25 24 29 30" stroke="#66858A" stroke-width="2" stroke-linecap="round"/>
+    <text x="45" y="21" fill="#526A70" font-family="Arial,sans-serif" font-size="7" letter-spacing="1">SOUND</text>
+    <text x="45" y="31" fill="#526A70" font-family="Arial,sans-serif" font-size="7" letter-spacing="1">POST</text>
+  </g>
+  <g clip-path="url(#scene-04)">
+    <rect x="38" y="92" width="924" height="492" fill="url(#garden-04)"/>
+    <circle cx="182" cy="175" r="47" fill="#E7C79C"/>
+    <path d="M38 363C174 320 282 331 387 346C499 362 628 343 741 318C833 297 912 304 962 286V584H38V363Z" fill="#8DA294"/>
+    <path d="M38 418C191 376 286 391 407 404C537 418 672 399 797 376C863 364 918 365 962 351V584H38V418Z" fill="#B6B7A1"/>
+    <path d="M38 483C177 456 298 470 428 477C575 485 710 468 836 449C890 441 932 442 962 433V584H38V483Z" fill="#6F8F7F"/>
+    <path d="M38 544C182 516 302 532 434 537C583 543 728 526 846 509C897 502 932 503 962 496V584H38V544Z" fill="#9FB19D"/>
+    <path d="M38 568C181 550 307 559 436 562C591 565 722 548 846 535C901 529 935 530 962 525" stroke="#E4E2D4" stroke-width="4" stroke-linecap="round"/>
+    <path d="M244 460V289M245 309L157 266M245 309L340 256M245 309L357 329" stroke="#536D70" stroke-width="9" stroke-linecap="round"/>
+    <path d="M148 261C156 235 182 218 212 221L246 309C209 309 177 294 148 261Z" fill="#C88972" stroke="#F0E8D8" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M341 249C315 227 302 198 308 167C341 181 365 207 376 238L340 309Z" fill="#6F9390" stroke="#F0E8D8" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M357 321C395 323 425 340 439 372C403 378 369 364 342 342L357 321Z" fill="#D6B48D" stroke="#F0E8D8" stroke-width="7" stroke-linejoin="round"/>
+    <circle cx="245" cy="309" r="18" fill="#B5746F" stroke="#F0E8D8" stroke-width="6"/>
+    <path d="M245 460L228 496M245 460L266 500M214 500H280" stroke="#536D70" stroke-width="8" stroke-linecap="round"/>
+    <path d="M555 466V240M555 280L505 247M555 280L610 245" stroke="#536D70" stroke-width="8" stroke-linecap="round"/>
+    <path d="M488 241C501 220 524 213 547 219L559 281C530 278 507 264 488 241Z" fill="#D4A27E" stroke="#F0E8D8" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M621 237C602 216 595 192 601 166C628 179 645 200 654 225L559 281Z" fill="#748E88" stroke="#F0E8D8" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="555" cy="280" r="15" fill="#B5746F" stroke="#F0E8D8" stroke-width="6"/>
+    <path d="M555 466L540 500M555 466L573 502M526 502H589" stroke="#536D70" stroke-width="8" stroke-linecap="round"/>
+    <path d="M757 476V331M757 352L713 323M757 352L805 320" stroke="#536D70" stroke-width="7" stroke-linecap="round"/>
+    <path d="M701 317C715 297 735 291 754 296L761 353C735 349 715 337 701 317Z" fill="#6F9390" stroke="#F0E8D8" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M814 313C797 294 792 275 797 253C820 264 836 282 843 304L761 353Z" fill="#C88972" stroke="#F0E8D8" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="757" cy="352" r="14" fill="#B5746F" stroke="#F0E8D8" stroke-width="6"/>
+    <path d="M757 476L744 508M757 476L772 509M730 510H783" stroke="#536D70" stroke-width="7" stroke-linecap="round"/>
+    <path d="M456 223C483 216 502 218 523 228M660 194C687 187 711 190 731 199M858 248C882 242 902 244 920 252" stroke="#708B84" stroke-width="4" stroke-linecap="round"/>
+    <path d="M114 512C131 471 147 450 163 427M145 525C157 494 177 475 195 461M900 508C887 475 872 453 855 434M928 514C914 485 901 468 882 451" stroke="#5D8073" stroke-width="5" stroke-linecap="round"/>
+    <path d="M145 478C123 469 117 450 128 436C151 440 160 457 145 478ZM182 490C162 480 160 463 171 450C191 455 198 473 182 490ZM881 476C901 465 904 447 892 435C873 441 866 459 881 476ZM914 492C932 481 934 465 923 454C906 460 899 477 914 492Z" fill="#6E9585"/>
+  </g>
+  <path d="M48 608H952" stroke="#C8CBC2" stroke-width="2"/>
+  <text x="50" y="650" fill="#344348" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="2">SOUND-MACHINE GARDEN</text>
+  <text x="950" y="650" text-anchor="end" fill="#718183" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">TUNE IN, TUNE OUT</text>
+</svg>
