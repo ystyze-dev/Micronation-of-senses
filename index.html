@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f2e9">
+    <meta name="description" content="Explore five imagined states built around sensory difference, shared knowledge, and care.">
+    <title>Micronation of Senses — A country for every way of sensing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Micronation of Senses home">
+        <span class="wordmark-seal" aria-hidden="true"><span></span></span>
+        <span class="wordmark-name">A small country<br><strong>for all our senses</strong></span>
+      </a>
+      <a class="header-note" href="#about"><span class="live-dot" aria-hidden="true"></span> A living atlas of belonging <span class="header-arrow" aria-hidden="true">↘</span></a>
+    </header>
+
+    <main id="home">
+      <section class="atlas" aria-labelledby="atlas-heading">
+        <div class="atlas-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Five states · one shared world</p>
+          <p class="intro-copy">A micronation imagined through sensory difference, where each way of noticing has something to teach us.</p>
+        </div>
+
+        <div class="constellation" aria-label="Choose a state to open its citizen kit">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <span class="orbit-dot" aria-hidden="true"></span>
+
+          <button class="state-window state-olfaction" type="button" data-state="olfaction" aria-haspopup="dialog" aria-controls="kit-dialog">
+            <span class="flag-window"><img src="Inspiration%20Images/Aromapolis/Aromapolis_flag.jpg" alt="" width="180" height="120"></span>
+            <span class="state-label">Olfaction</span>
+            <span class="state-place">Aromapolis</span>
+          </button>
+          <button class="state-window state-touch" type="button" data-state="touch" aria-haspopup="dialog" aria-controls="kit-dialog">
+            <span class="flag-window"><img src="Inspiration%20Images/Tactilia/Tactilia%20flag.jpg" alt="" width="180" height="120"></span>
+            <span class="state-label">Touch</span>
+            <span class="state-place">Tactilia</span>
+          </button>
+          <button class="state-window state-taste" type="button" data-state="taste" aria-haspopup="dialog" aria-controls="kit-dialog">
+            <span class="flag-window"><img src="Inspiration%20Images/Gustoville/Gustoville%20flag.jpg" alt="" width="180" height="120"></span>
+            <span class="state-label">Taste</span>
+            <span class="state-place">Gustoville</span>
+          </button>
+          <button class="state-window state-hearing" type="button" data-state="hearing" aria-haspopup="dialog" aria-controls="kit-dialog">
+            <span class="flag-window"><img src="Inspiration%20Images/Audioburg/Reference%204.jpg" alt="" width="180" height="120"></span>
+            <span class="state-label">Hearing</span>
+            <span class="state-place">Audioburgo</span>
+          </button>
+          <button class="state-window state-vision" type="button" data-state="vision" aria-haspopup="dialog" aria-controls="kit-dialog">
+            <span class="flag-window"><img src="Inspiration%20Images/Optiburg/Optiburg_flag.jpg" alt="" width="180" height="120"></span>
+            <span class="state-label">Vision</span>
+            <span class="state-place">Optiburg</span>
+          </button>
+
+          <div class="atlas-center">
+            <span class="center-kicker">Welcome to</span>
+            <h1 id="atlas-heading">Micronation<br>of <em>Senses</em></h1>
+            <span class="center-rule" aria-hidden="true"></span>
+            <p>Five ways to belong.<br>Room for every way to sense.</p>
+          </div>
+        </div>
+
+        <div class="atlas-caption">
+          <span class="caption-index">01 <span aria-hidden="true">/</span> 05</span>
+          <span class="caption-instruction"><span class="caption-mark" aria-hidden="true">✳</span> Choose a flag to open a citizen kit</span>
+          <span class="caption-note">An invitation to notice differently</span>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> The founding idea</p>
+        <div class="about-content">
+          <h2 id="about-heading">Not a measure of more or less.<br><em>A reason to make room.</em></h2>
+          <div class="about-copy">
+            <p>Each state is shaped by citizens who sense the world in different ways. Those with heightened senses share their knowledge; those with less developed senses shape systems that work for everyone.</p>
+            <p>Here, access is a form of hospitality. Every visitor receives a small tool to help them find their way—and every citizen has a part in making the country.</p>
+          </div>
+        </div>
+        <div class="about-footer">
+          <span>Built on empathy, access & shared knowledge</span>
+          <span>Five states, held together by care <span aria-hidden="true">↗</span></span>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="kit-dialog" id="kit-dialog" aria-labelledby="kit-title">
+      <article class="kit-sheet">
+        <header class="kit-header">
+          <a class="wordmark kit-wordmark" href="#home" aria-label="Micronation of Senses">
+            <span class="wordmark-seal" aria-hidden="true"><span></span></span>
+            <span class="wordmark-name">Citizen kit <strong>· <span id="kit-country-short">State</span></strong></span>
+          </a>
+          <div class="kit-header-actions">
+            <span class="kit-edition">VISITOR FIELD GUIDE <span aria-hidden="true">/</span> <span id="kit-number">01</span></span>
+            <button class="close-button" type="button" aria-label="Close citizen kit"><span aria-hidden="true">×</span></button>
+          </div>
+        </header>
+
+        <div class="kit-main">
+          <div class="kit-visuals">
+            <figure class="flag-card">
+              <span class="card-overline">01 / STATE FLAG</span>
+              <img id="kit-flag" src="" alt="" width="640" height="430">
+              <figcaption id="kit-flag-caption"></figcaption>
+            </figure>
+
+            <figure class="map-card">
+              <div class="map-image-wrap">
+                <img id="kit-map" src="" alt="" width="640" height="430">
+                <span class="map-stamp" aria-hidden="true">FIELD<br>MAP</span>
+              </div>
+              <figcaption><span class="card-overline">02 / YOUR NEW SURROUNDINGS</span><strong id="kit-map-caption"></strong></figcaption>
+            </figure>
+
+            <section class="object-card" aria-labelledby="object-heading">
+              <div class="object-symbol" id="object-symbol" aria-hidden="true"></div>
+              <div>
+                <span class="card-overline">03 / A GIFT FOR THE ROAD</span>
+                <h3 id="object-heading"></h3>
+                <p id="object-description"></p>
+                <span class="object-note">Every citizen carries one. Yours is to keep.</span>
+              </div>
+            </section>
+          </div>
+
+          <div class="kit-story">
+            <div class="kit-title-block">
+              <span class="eyebrow"><span class="eyebrow-line"></span><span id="kit-sense"></span> STATE</span>
+              <h2 id="kit-title"></h2>
+              <p class="kit-deck" id="kit-deck"></p>
+            </div>
+
+            <section class="manifesto">
+              <span class="card-overline">A NOTE FROM THE MANIFESTO</span>
+              <h3 id="manifesto-heading"></h3>
+              <p id="manifesto-copy"></p>
+            </section>
+
+            <section class="sensory-pair" aria-label="Ways of sensing in this state">
+              <article class="sensory-note">
+                <span class="sensory-symbol" aria-hidden="true">↗</span>
+                <span class="card-overline">HEIGHTENED SENSING</span>
+                <p id="over-description"></p>
+              </article>
+              <article class="sensory-note sensory-note-muted">
+                <span class="sensory-symbol" aria-hidden="true">↘</span>
+                <span class="card-overline">LESS DEVELOPED SENSING</span>
+                <p id="under-description"></p>
+              </article>
+            </section>
+
+            <p class="reciprocity-note"><span class="reciprocity-mark" aria-hidden="true">✳</span><span id="reciprocity-copy"></span></p>
+            <footer class="kit-footer">
+              <span>MICRONATION OF SENSES</span>
+              <button class="close-text-button" type="button">Return to the atlas <span aria-hidden="true">↗</span></button>
+            </footer>
+          </div>
+        </div>
+      </article>
+    </dialog>
+
+    <footer class="site-footer">
+      <span>Micronation of Senses <span aria-hidden="true">·</span> A world imagined together</span>
+      <a href="#home">Back to the beginning ↑</a>
+    </footer>
+  </body>
+</html>
