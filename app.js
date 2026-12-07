@@ -103,6 +103,8 @@ function openKit(stateKey) {
   dialog.dataset.state = stateKey;
   document.querySelector("#hearing-transit").hidden = stateKey !== "hearing";
   document.querySelector("#hearing-sanctuary").hidden = stateKey !== "hearing";
+  document.querySelector("#hearing-soundscape").hidden = stateKey !== "hearing";
+  document.querySelector("#hearing-bikeline").hidden = stateKey !== "hearing";
   document.querySelector("#kit-country-short").textContent = state.name;
   document.querySelector("#kit-number").textContent = state.number;
   document.querySelector("#kit-flag").src = state.flag;
