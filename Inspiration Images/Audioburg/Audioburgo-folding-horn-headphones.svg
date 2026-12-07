@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title description">
+  <title id="title">Folding-horn headphones</title>
+  <desc id="description">Over-ear headphones with two brass acoustic horns unfolded outward from their ear cups.</desc>
+  <g stroke="#3d493e" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 103V89c0-38 24-62 54-62s54 24 54 62v14" fill="none" stroke="#526d5b" stroke-width="9"/>
+    <path d="M72 91c0-29 19-49 48-49s48 20 48 49" fill="none" stroke="#879682" stroke-width="2"/>
+    <path d="M58 93h27v52H58c-7 0-12-5-12-12v-28c0-7 5-12 12-12z" fill="#6c8571" stroke-width="3"/>
+    <path d="M182 93h-27v52h27c7 0 12-5 12-12v-28c0-7-5-12-12-12z" fill="#6c8571" stroke-width="3"/>
+    <path d="M65 103h12v31H65c-3 0-5-2-5-5v-21c0-3 2-5 5-5zm110 0h-12v31h12c3 0 5-2 5-5v-21c0-3-2-5-5-5z" fill="#e1e6d9" stroke-width="2"/>
+    <path d="M59 100c-12-7-22-17-31-31L13 48q-4-7 3-10l20-8q5-2 8 3l18 37q7 13 13 22z" fill="#bd8055" stroke-width="3"/>
+    <path d="M181 100c12-7 22-17 31-31l15-21q4-7-3-10l-20-8q-5-2-8 3l-18 37q-7 13-13 22z" fill="#bd8055" stroke-width="3"/>
+    <path d="M17 39q-5 4-2 10l14 20m194-30q5 4 2 10l-14 20" fill="none" stroke="#805c42" stroke-width="2"/>
+    <path d="M63 92 44 66m133 26 19-26" fill="none" stroke="#e0b888" stroke-width="3"/>
+    <circle cx="69" cy="96" r="5" fill="#d4aa72" stroke-width="2"/>
+    <circle cx="171" cy="96" r="5" fill="#d4aa72" stroke-width="2"/>
+    <path d="M53 88c-8-7-12-14-14-23m162 23c8-7 12-14 14-23" fill="none" stroke="#8b9b80" stroke-width="2" stroke-dasharray="3 5"/>
+    <path d="M98 154h44m-32 8h20" fill="none" stroke="#a8ad9d" stroke-width="2"/>
+  </g>
+</svg>

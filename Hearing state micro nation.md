@@ -9,6 +9,7 @@ Musicians, piano tuners, sound engineers, instrument technicians, and acoustical
 Over-developed hearing citizens act as effective listening partners, environmental managers, and sensory bridges. They create:
 
 - Personal digital microphones with signal-to-no noise enhancement.
+- Folding-horn headphones that bring nearby speech and public announcements into clearer focus for foreign visitors and citizens with under-developed hearing.
 - Direct television and audio streamers for media access.
 - Tactile and haptic alerting systems.
 - Induction loops and telecoil-compatible public infrastructure.

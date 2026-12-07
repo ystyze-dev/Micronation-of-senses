@@ -831,6 +831,24 @@ button {
   font-size: 23px;
 }
 
+.object-art {
+  display: grid;
+  width: 78px;
+  height: 64px;
+  place-items: center;
+}
+
+.object-art img {
+  display: block;
+  width: 78px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.object-art [hidden] {
+  display: none;
+}
+
 .object-card .card-overline {
   color: #777b70;
   font-size: 7px;
@@ -1230,9 +1248,15 @@ button {
 
   .object-card {
     grid-column: 1 / -1;
-    grid-template-columns: 42px 1fr;
+    grid-template-columns: 68px 1fr;
     gap: 10px;
     padding: 10px;
+  }
+
+  .object-art,
+  .object-art img {
+    width: 68px;
+    height: 58px;
   }
 
   .object-symbol {

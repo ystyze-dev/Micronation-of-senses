@@ -7,9 +7,11 @@ const states = {
     map: "Inspiration%20Images/Audioburg/Reference%206.jpg",
     mapDescription: "The sound-craft quarter, whispering commons & tidal harbor",
     deck: "Magnetic metros, vinyl-wheel bicycles, and quieter stations make room for listening.",
-    object: "The listening loop",
+    object: "Folding-horn headphones",
     objectSymbol: ")))",
-    objectDescription: "A pocket signal token pairs clear visual cues with a gentle vibration, so you can follow an alert without having to hear it.",
+    objectImage: "Inspiration%20Images/Audioburg/Audioburgo-folding-horn-headphones.svg",
+    objectImageAlt: "Over-ear headphones with two brass acoustic horns unfolded outward from the ear cups.",
+    objectDescription: "Foreign visitors and citizens with under-developed hearing can unfold the acoustic horns to bring nearby speech and public announcements into clearer focus.",
     manifestoHeading: "Every voice deserves a way in.",
     manifesto: "Audioburgo believes listening is a shared practice. Captioned gathering places, tactile signals, and quiet gardens make room for citizens who hear the world in different ways.",
     heightened: "Some citizens isolate distant voices, map sound in every direction, and recognize the faintest signal. Constant listening can also be tiring.",
@@ -114,6 +116,17 @@ function openKit(stateKey) {
   document.querySelector("#object-heading").textContent = state.object;
   document.querySelector("#object-symbol").textContent = state.objectSymbol;
   document.querySelector("#object-description").textContent = state.objectDescription;
+  const objectImage = document.querySelector("#object-image");
+  const objectSymbol = document.querySelector("#object-symbol");
+  objectImage.hidden = !state.objectImage;
+  objectSymbol.hidden = Boolean(state.objectImage);
+  if (state.objectImage) {
+    objectImage.src = state.objectImage;
+    objectImage.alt = state.objectImageAlt;
+  } else {
+    objectImage.removeAttribute("src");
+    objectImage.alt = "";
+  }
   document.querySelector("#manifesto-heading").textContent = state.manifestoHeading;
   document.querySelector("#manifesto-copy").textContent = state.manifesto;
   document.querySelector("#over-description").textContent = state.heightened;
