@@ -6,7 +6,7 @@ const states = {
     flag: "Inspiration%20Images/Audioburg/Reference%204.jpg",
     map: "Inspiration%20Images/Audioburg/Reference%206.jpg",
     mapDescription: "The sound-craft quarter, whispering commons & tidal harbor",
-    deck: "A harbor city tuned for listening, quiet, and every kind of conversation.",
+    deck: "Magnetic metros, vinyl-wheel bicycles, and quieter stations make room for listening.",
     object: "The listening loop",
     objectSymbol: ")))",
     objectDescription: "A pocket signal token pairs clear visual cues with a gentle vibration, so you can follow an alert without having to hear it.",
@@ -99,6 +99,7 @@ function openKit(stateKey) {
   }
 
   dialog.dataset.state = stateKey;
+  document.querySelector("#hearing-transit").hidden = stateKey !== "hearing";
   document.querySelector("#kit-country-short").textContent = state.name;
   document.querySelector("#kit-number").textContent = state.number;
   document.querySelector("#kit-flag").src = state.flag;
