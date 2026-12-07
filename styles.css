@@ -576,7 +576,8 @@ button {
 
 .kit-dialog .map-card,
 .kit-dialog .object-card,
-.kit-dialog .bicycle-card {
+.kit-dialog .bicycle-card,
+.kit-dialog .activity-card {
   border-color: color-mix(in srgb, var(--state-accent) 24%, transparent);
 }
 
@@ -820,7 +821,8 @@ button {
   font-weight: 500;
 }
 
-.bicycle-card {
+.bicycle-card,
+.activity-card {
   margin: 0;
   overflow: hidden;
   background: #e8e8e3;
@@ -828,26 +830,30 @@ button {
   border-radius: 9px;
 }
 
-.bicycle-card img {
+.bicycle-card img,
+.activity-card img {
   display: block;
   width: 100%;
   height: auto;
   filter: grayscale(0.14) sepia(0.04) saturate(0.84);
 }
 
-.bicycle-card figcaption {
+.bicycle-card figcaption,
+.activity-card figcaption {
   display: grid;
   gap: 6px;
   padding: 10px 11px 12px;
 }
 
-.bicycle-card figcaption span {
+.bicycle-card figcaption span,
+.activity-card figcaption span {
   color: #6d7e87;
   font-size: 9px;
   line-height: 1.45;
 }
 
-.bicycle-card figcaption strong {
+.bicycle-card figcaption strong,
+.activity-card figcaption strong {
   display: block;
   margin-bottom: 0;
   color: #415f73;
@@ -855,25 +861,6 @@ button {
   font-size: 7px;
   font-weight: 500;
   letter-spacing: 0.04em;
-}
-
-.bike-designers,
-.bike-reference {
-  display: block;
-  margin-top: 6px;
-  font-size: 7px;
-  line-height: 1.45;
-}
-
-.bike-designers {
-  color: #4d6978;
-}
-
-.bike-reference {
-  width: fit-content;
-  color: #9c706d;
-  text-decoration: underline;
-  text-underline-offset: 2px;
 }
 
 .object-card {
