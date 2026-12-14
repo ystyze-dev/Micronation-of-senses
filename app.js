@@ -13,7 +13,7 @@ const states = {
     objectImageAlt: "A hand-drawn technical concept of padded headphones with telescoping copper and silver sleeves, flared listening horns, and folded and retracted storage views.",
     objectDescription: "Foreign visitors and citizens with under-developed hearing can extend the telescoping sleeves to bring the listening horns toward nearby speech and public announcements. Retract the sleeves and fold the headphones for travel.",
     manifestoHeading: "Every voice deserves a way in.",
-    manifesto: "Audioburgo believes listening is a shared practice. Captioned gathering places, tactile signals, and quiet gardens make room for citizens who hear the world in different ways.",
+    manifesto: "Listening is a civic practice and acoustic knowledge is a collective inheritance. Audioburgo amplifies without overwhelming, protects silence, and translates sound into captions, vibration, light, and movement.",
     heightened: "Some citizens isolate distant voices, map sound in every direction, and recognize the faintest signal. Constant listening can also be tiring.",
     lessDeveloped: "Others take in sounds as a broad blend and need a clear, direct signal. Visual, tactile, and captioned cues make communication easier to share.",
     reciprocity: "Borrow a signal token at the harbor gate. It is yours for the whole journey—and yours to pass on.",
@@ -51,7 +51,7 @@ const states = {
     objectSymbol: "⌗",
     objectDescription: "A folding tactile route map marks bridges, paths, and landmarks in raised lines, so you can find your way without relying on fine detail.",
     manifestoHeading: "A place is only found when all can find it.",
-    manifesto: "Optiburg believes access begins with orientation. Tactile maps, generous contrast, spoken descriptions, and clear landmarks make the landscape legible in more than one way.",
+    manifesto: "Light can govern no citizen alone. Optiburg translates vision into raised routes, generous contrast, sound, and spoken space so orientation becomes a shared civic resource.",
     heightened: "Some citizens spot fine detail, track fast movement, and notice contrast across long distances. Dense visual information can still overwhelm.",
     lessDeveloped: "Others may miss distant details, subtle motion, or low-contrast paths. Raised maps, steady landmarks, magnifiers, and guided routes help everyone explore.",
     reciprocity: "Keep the pocket map close. Local guides can add a raised-line route wherever you roam.",
@@ -89,7 +89,7 @@ const states = {
     objectSymbol: "◉",
     objectDescription: "A reusable tasting card and neutral palate biscuit help you compare flavor intensity and choose what feels right to eat.",
     manifestoHeading: "There is no single right way to taste.",
-    manifesto: "Gustoville believes a good table makes space for every palate. Clear flavor notes, thoughtful choices, and shared recipes let citizens enjoy food without needing to taste it all alike.",
+    manifesto: "Flavor is never a test of belonging. Gustoville translates taste through temperature, rhythm, aroma, texture, and clear choice, making pleasure available beyond a single palate.",
     heightened: "Some citizens can separate delicate flavor notes and detect tiny changes. Their palates may tire, so quiet resets and careful tasting matter.",
     lessDeveloped: "Others experience subtle flavors as a broad impression and may need a clearer profile. Ingredient labels and flexible seasoning put choice in each guest's hands.",
     reciprocity: "Take the palate card to any shared kitchen. The meal is yours to shape; there is no required tasting.",
@@ -127,7 +127,7 @@ const states = {
     objectSymbol: "≋",
     objectDescription: "A pocket air-quality monitor gives a light and gentle vibration when conditions change. It never relies on smell alone to warn you.",
     manifestoHeading: "Safety should never depend on one sense.",
-    manifesto: "Aromapolis believes a changing environment should be understandable to all. Shared air monitors, visible warnings, and scent-free refuges make safety a public promise.",
+    manifesto: "The invisible environment must remain perceptible to all. Aromapolis translates fragrance and atmospheric change into monitors, visible warnings, vibration, and scent-free refuges.",
     heightened: "Some citizens recognize faint odors, separate complex aromas, and track their source. Strong scents can quickly become tiring.",
     lessDeveloped: "Others may not notice an odor, or may lose track of it over time. Air monitors and visual or tactile warnings keep hazards from going unseen—or unsmelled.",
     reciprocity: "Clip the badge where you can see or feel it. Its alerts work without a nose.",
@@ -165,7 +165,7 @@ const states = {
     objectSymbol: "◇",
     objectDescription: "A small set of textured markers helps you recognize routes, handles, and shared tools by touch or sight.",
     manifestoHeading: "Make the world easier to feel your way through.",
-    manifesto: "Tactilia believes useful knowledge should be felt, seen, and shared. Tactile paths, clear markers, and adaptable tools make craftsmanship and everyday journeys safer for all.",
+    manifesto: "Touch carries knowledge and invitation. Tactilia translates pressure, texture, temperature, and movement into routes, tools, and signals that can be felt, seen, and shared.",
     heightened: "Some citizens notice the smallest textures, pressure changes, and material differences. Busy surfaces can become an exhausting flood of detail.",
     lessDeveloped: "Others experience touch in broader categories or rely on visual feedback for force and texture. Consistent markers and instrumented tools make details easier to navigate.",
     reciprocity: "Use the texture markers to find the next path. Keep them, or leave them for the next traveler.",
@@ -213,6 +213,7 @@ function openKit(stateKey) {
   document.querySelector("#hearing-postcards").hidden = stateKey !== "hearing";
   document.querySelector("#hearing-argumint").hidden = stateKey !== "hearing";
   document.querySelector("#hearing-events").hidden = stateKey !== "hearing";
+  document.querySelector("#territory-declaration").hidden = stateKey !== "hearing";
   document.querySelector("#kit-country-short").textContent = state.name;
   document.querySelector("#kit-number").textContent = state.number;
   document.querySelector("#kit-flag").src = state.flag;
