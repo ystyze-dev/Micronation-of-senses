@@ -303,3 +303,11 @@ dialog.addEventListener("click", (event) => {
     dialog.close();
   }
 });
+
+const manifestoTrigger = document.querySelector("#manifesto-trigger");
+
+manifestoTrigger.addEventListener("click", () => {
+  const charter = document.querySelector("#charter");
+  charter.scrollIntoView({ behavior: "smooth", block: "start" });
+  window.history.replaceState(null, "", "#charter");
+});
