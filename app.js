@@ -7,11 +7,11 @@ const states = {
     map: "Inspiration%20Images/Audioburg/Reference%206.jpg",
     mapDescription: "The sound-craft quarter, whispering commons & tidal harbor",
     deck: "A record-wheel bicycle turns movement into a gentle wayfinding signal.",
-    object: "Telescoping-horn headphones",
+    object: "Telescopic horns",
     objectSymbol: ")))",
-    objectImage: "Inspiration%20Images/Audioburg/Audioburgo-folding-horn-headphones.jpg",
-    objectImageAlt: "A hand-drawn technical concept of padded headphones with telescoping copper and silver sleeves, flared listening horns, and folded and retracted storage views.",
-    objectDescription: "Foreign visitors and citizens with under-developed hearing can extend the telescoping sleeves to bring the listening horns toward nearby speech and public announcements. Retract the sleeves and fold the headphones for travel.",
+    objectImage: "Inspiration%20Images/Audioburg/Audioburgo-telescoping-horn-headphones-photo.jpg",
+    objectImageAlt: "Two black 3D-printed telescoping listening-horn attachments, one extended and one retracted, on a light tabletop.",
+    objectDescription: "Citizens and visitors can extend or retract the telescoping sleeves to bring nearby speech and public announcements into clearer focus. The horns fold away for travel.",
     manifestoHeading: "Every voice deserves a way in.",
     manifesto: "Listening is a civic practice and acoustic knowledge is a collective inheritance. Audioburgo amplifies without overwhelming, protects silence, and translates sound into captions, vibration, light, and movement.",
     heightened: "Some citizens isolate distant voices, map sound in every direction, and recognize the faintest signal. Constant listening can also be tiring.",
@@ -47,9 +47,11 @@ const states = {
     map: "Inspiration%20Images/Optiburg/Optiburg_city.jpg",
     mapDescription: "The prism commons, highland paths & canyon bridges",
     deck: "A bright, far-reaching landscape navigated by sight, sound, and touch.",
-    object: "The pocket relief map",
+    object: "The night-path light",
     objectSymbol: "⌗",
-    objectDescription: "A folding tactile route map marks bridges, paths, and landmarks in raised lines, so you can find your way without relying on fine detail.",
+    objectImage: "Inspiration%20Images/Optiburg/Optiburg-night-guiding-light.jpg",
+    objectImageAlt: "A perforated wooden light box designed to shine through its many round openings.",
+    objectDescription: "This perforated wooden light guides citizens through the darkness, casting points of light to help orient them along the way.",
     manifestoHeading: "A place is only found when all can find it.",
     manifesto: "Light can govern no citizen alone. Optiburg translates vision into raised routes, generous contrast, sound, and spoken space so orientation becomes a shared civic resource.",
     heightened: "Some citizens spot fine detail, track fast movement, and notice contrast across long distances. Dense visual information can still overwhelm.",
@@ -161,14 +163,16 @@ const states = {
     map: "Inspiration%20Images/Tactilia/Tactilia_city.jpg",
     mapDescription: "The forest walkways, tactile gardens & material workshops",
     deck: "A forest of paths, surfaces, and places that speak through touch.",
-    object: "The texture wayfinder",
+    object: "The sanctuary keepsake box",
     objectSymbol: "◇",
-    objectDescription: "A small set of textured markers helps you recognize routes, handles, and shared tools by touch or sight.",
+    objectImage: "Inspiration%20Images/Tactilia/Tactilia-nature-fragment-collection-box.jpg",
+    objectImageAlt: "An open wooden collection box holding soft feathers beside a tray with seed pods and small branches.",
+    objectDescription: "Citizens carry this wooden box on journeys to Tactilia's nature sanctuaries, collecting small, found fragments along the way. Each texture offers comfort and a tactile reminder of the landscape.",
     manifestoHeading: "Make the world easier to feel your way through.",
     manifesto: "Touch carries knowledge and invitation. Tactilia translates pressure, texture, temperature, and movement into routes, tools, and signals that can be felt, seen, and shared.",
     heightened: "Some citizens notice the smallest textures, pressure changes, and material differences. Busy surfaces can become an exhausting flood of detail.",
     lessDeveloped: "Others experience touch in broader categories or rely on visual feedback for force and texture. Consistent markers and instrumented tools make details easier to navigate.",
-    reciprocity: "Use the texture markers to find the next path. Keep them, or leave them for the next traveler.",
+    reciprocity: "Join a sanctuary walk, collect small fallen fragments, and bring home a box of textures to revisit and share.",
     careers: [
       {
         title: "Haptic Materials Specialist",
@@ -196,6 +200,9 @@ const states = {
 const dialog = document.querySelector("#kit-dialog");
 const closeButton = dialog.querySelector(".close-button");
 const closeTextButton = dialog.querySelector(".close-text-button");
+const objectImageButton = document.querySelector("#object-image-button");
+const objectImageDialog = document.querySelector("#object-image-dialog");
+const objectImageCloseButton = document.querySelector("#object-image-close");
 const stateButtons = document.querySelectorAll(".state-window");
 
 function openKit(stateKey) {
@@ -231,6 +238,10 @@ function openKit(stateKey) {
   const objectImage = document.querySelector("#object-image");
   const objectSymbol = document.querySelector("#object-symbol");
   objectImage.hidden = !state.objectImage;
+  objectImageButton.hidden = !state.objectImage;
+  objectImageButton.disabled = !["hearing", "touch", "vision"].includes(stateKey);
+  objectImageButton.setAttribute("aria-label", `View a larger image of ${state.object}`);
+  objectImageDialog.setAttribute("aria-label", `Enlarged image of ${state.object}`);
   objectSymbol.hidden = Boolean(state.objectImage);
   if (state.objectImage) {
     objectImage.src = state.objectImage;
@@ -297,6 +308,34 @@ stateButtons.forEach((button) => {
 
 closeButton.addEventListener("click", () => dialog.close());
 closeTextButton.addEventListener("click", () => dialog.close());
+
+objectImageButton.addEventListener("click", () => {
+  const image = document.querySelector("#object-image");
+  const enlargedImage = document.querySelector("#object-image-large");
+  enlargedImage.src = image.src;
+  enlargedImage.alt = image.alt;
+  objectImageDialog.showModal();
+});
+
+objectImageCloseButton.addEventListener("click", () => objectImageDialog.close());
+
+objectImageDialog.addEventListener("cancel", (event) => {
+  event.preventDefault();
+  objectImageDialog.close();
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && objectImageDialog.open) {
+    event.preventDefault();
+    objectImageDialog.close();
+  }
+}, true);
+
+objectImageDialog.addEventListener("click", (event) => {
+  if (event.target === objectImageDialog) {
+    objectImageDialog.close();
+  }
+});
 
 dialog.addEventListener("click", (event) => {
   if (event.target === dialog) {
